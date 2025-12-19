@@ -89,7 +89,7 @@ function App() {
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
                 <div className="bg-white rounded-lg shadow-md p-10">
                   <img 
-                    src="src/image/chunky yarn.webp" 
+                    src="public/chunky yarn.webp" 
                     alt="Chunky Yarn"
                     className="object-cover rounded-lg mb-4"
                   />
@@ -99,7 +99,7 @@ function App() {
                 
                 <div className="bg-white rounded-lg shadow-md p-10">
                   <img 
-                    src="src/image/monaco yarn.png" 
+                    src="public/monaco yarn.png" 
                     alt="Cotton Milk Yarn"
                     className="object-cover rounded-lg mb-4"
                   />
@@ -109,7 +109,7 @@ function App() {
                 
                 <div className="bg-white rounded-lg shadow-md p-10">
                   <img 
-                    src="src/image/cotton milk yarn.webp" 
+                    src="public/cotton milk yarn.webp" 
                     alt="Monaco Yarn"
                     className="object-cover rounded-lg mb-4"
                   />
