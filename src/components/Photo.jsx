@@ -97,7 +97,7 @@ function Photo() {
       {/* Header */}
       <div className="bg-blue-200 mb-7">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-          <h1 className="text-3xl font-bold text-gray-900">Photo Gallery System</h1>
+          <h1 className="text-3xl font-bold text-gray-900 animate-bounce">Photo Gallery System</h1>
         </div>
       </div>
 
@@ -186,7 +186,6 @@ function Photo() {
         <div>
           <div className="mb-6">
             <h2 className="text-2xl font-bold text-gray-800">Crochet Photo Viewing</h2>
-            <p className="text-gray-600 text-sm mt-1">Saved photos are stored here permanently</p>
           </div>
 
           {/* Photo Storage Grid */}
